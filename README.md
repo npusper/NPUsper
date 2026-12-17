@@ -1,8 +1,16 @@
 # NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs
 
+**NeurIPS 2026**
+
+Hojeong Lee, Sihyeon Lee, Sungwon Woo, Chengpo Yan, Suman Banerjee, Seyeon Kim
+
+[![arXiv](https://img.shields.io/badge/arXiv-2607.01108-b31b1b.svg)](https://arxiv.org/abs/2607.01108)
+
+Official implementation of NPUsper.
+
 ## Demo
 
-<video src="https://github.com/user-attachments/assets/d1a675ec-14e9-49e9-81b2-159ff8c9401d" controls width="100%"></video>
+https://github.com/user-attachments/assets/d1a675ec-14e9-49e9-81b2-159ff8c9401d
 
 ## Overview
 
@@ -265,3 +273,18 @@ python run_streaming_comparison.py \
 | `--ours-word-end-offset` | Carryover offset in sec (default `-0.2`) |
 
 Results are saved to `whisper-onnx/eval/comparison_results/comparison_<datetime>_<model>_<N>samples_step<step>/`.
+
+---
+
+## Citation
+
+If you find our work useful, please cite our paper:
+
+```bibtex
+@article{lee2026npusper,
+  title={NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs},
+  author={Lee, Hojeong and Lee, Sihyeon and Woo, Sungwon and Yan, Chengpo and Banerjee, Suman and Kim, Seyeon},
+  journal={arXiv preprint arXiv:2607.01108},
+  year={2026}
+}
+```
