@@ -2,7 +2,9 @@
 
 **NeurIPS 2026**
 
-Hojeong Lee, Sihyeon Lee, Sungwon Woo, Chengpo Yan, Suman Banerjee, Seyeon Kim
+Hojeong Lee\*, Sihyeon Lee\*, Sungwon Woo, Chengpo Yan, Suman Banerjee, Seyeon Kim
+
+(\* Equal contribution)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2607.01108-b31b1b.svg)](https://arxiv.org/abs/2607.01108)
 
